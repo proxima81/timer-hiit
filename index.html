@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HIIT Timer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>HIIT TIMER</h1>
+
+<div class="settings">
+
+<label>
+Exercice (1-60s)
+<input type="number" id="exercise" min="1" max="60" value="30">
+</label>
+
+<label>
+Repos (0-180s)
+<input type="number" id="rest" min="0" max="180" value="15">
+</label>
+
+<label>
+Tours (1-10)
+<input type="number" id="rounds" min="1" max="10" value="5">
+</label>
+
+<label>
+Repos entre tours (0-180s)
+<input type="number" id="roundRest" min="0" max="180" value="60">
+</label>
+
+</div>
+
+<div class="timer-container">
+
+<svg width="300" height="300">
+
+<circle
+class="background"
+cx="150"
+cy="150"
+r="130">
+</circle>
+
+<circle
+id="progress"
+class="progress"
+cx="150"
+cy="150"
+r="130">
+</circle>
+
+</svg>
+
+<div id="time">30</div>
+
+</div>
+
+<h2 id="phase">PRÊT</h2>
+
+<p id="roundInfo">Tour 1 / 5</p>
+
+<div class="buttons">
+<button id="startBtn">START</button>
+<button id="pauseBtn">PAUSE</button>
+<button id="resetBtn">RESET</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
